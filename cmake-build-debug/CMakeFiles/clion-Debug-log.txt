@@ -1,0 +1,16 @@
+/opt/clion-2024.3.4/bin/cmake/linux/x64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/opt/clion-2024.3.4/bin/ninja/linux/x64/ninja -G Ninja -S /home/michal/open3d/matcher -B /home/michal/open3d/matcher/cmake-build-debug
+CMake Deprecation Warning at /home/michal/Downloads/open3d-devel-linux-x86_64-cxx11-abi-0.19.0/lib/cmake/Open3D/Open3DConfig.cmake:18 (cmake_policy):
+  The OLD behavior for policy CMP0072 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+Call Stack (most recent call first):
+  CMakeLists.txt:9 (find_package)
+
+
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/michal/open3d/matcher/cmake-build-debug

@@ -1,0 +1,68 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install",
+			"LASZIP_ADD_LIBRARY"
+		],
+		"files" : 
+		[
+			"3rdparty/LASzip/cmake/macros.cmake",
+			"3rdparty/LASzip/src/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 37,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 68,
+				"parent" : 1
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"3rdparty/LASzip/lib/liblaszip.so.8.0.6",
+				"3rdparty/LASzip/lib/liblaszip.so.8"
+			],
+			"targetId" : "laszip::@cdf0a708efed21c89c6b",
+			"targetIndex" : 3,
+			"targetInstallNamelink" : "skip",
+			"type" : "target"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"3rdparty/LASzip/lib/liblaszip.so"
+			],
+			"targetId" : "laszip::@cdf0a708efed21c89c6b",
+			"targetIndex" : 3,
+			"targetInstallNamelink" : "only",
+			"type" : "target"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "3rdparty/LASzip/src",
+		"source" : "3rdparty/LASzip/src"
+	}
+}

@@ -1,0 +1,168 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				},
+				{
+					"build" : "3rdparty/LASzip",
+					"childIndexes" : 
+					[
+						2,
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-3rdparty.LASzip-Debug-727e6e053ea7c70cfb57.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "3rdparty/LASzip",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "3rdparty/LASzip/src",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-3rdparty.LASzip.src-Debug-76e52a3b05a21bc3309b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "3rdparty/LASzip/src",
+					"targetIndexes" : 
+					[
+						3
+					]
+				},
+				{
+					"build" : "3rdparty/LASzip/dll",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-3rdparty.LASzip.dll-Debug-43c5d467cbaff3345d0a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "3rdparty/LASzip/dll",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "global_registration_cpp",
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1,
+						2,
+						3
+					],
+					"name" : "LASZIP",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "dist::@607481d0e4703f93efd4",
+					"jsonFile" : "target-dist-Debug-b642f858f99fdbd58cd8.json",
+					"name" : "dist",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_registration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_registration-Debug-24aeaa7aed4037ad861a.json",
+					"name" : "global_registration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "global_registration_laz::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-global_registration_laz-Debug-812dc15a3406cdbce9ef.json",
+					"name" : "global_registration_laz",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "laszip::@cdf0a708efed21c89c6b",
+					"jsonFile" : "target-laszip-Debug-b41339514437a8f807b4.json",
+					"name" : "laszip",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "laszip_api::@2049f445f9ffe8a46e4d",
+					"jsonFile" : "target-laszip_api-Debug-1037c93754edfb77e7da.json",
+					"name" : "laszip_api",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/michal/open3d/matcher/cmake-build-debug",
+		"source" : "/home/michal/open3d/matcher"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
